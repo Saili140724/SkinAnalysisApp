@@ -1,0 +1,34 @@
+[debug] [2025-08-24T11:18:31.764Z] ----------------------------------------------------------------------
+[debug] [2025-08-24T11:18:31.766Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Admin\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-08-24T11:18:31.766Z] CLI Version:   14.14.0
+[debug] [2025-08-24T11:18:31.766Z] Platform:      win32
+[debug] [2025-08-24T11:18:31.767Z] Node Version:  v22.17.1
+[debug] [2025-08-24T11:18:31.767Z] Time:          Sun Aug 24 2025 16:48:31 GMT+0530 (India Standard Time)
+[debug] [2025-08-24T11:18:31.767Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-24T11:18:31.771Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-24T11:18:31.772Z] > authorizing via signed-in user (sailideshmukh97@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Admin\MyFirstApp
+
+[debug] [2025-08-24T11:19:10.685Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\Admin\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:518:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1132:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:530:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.

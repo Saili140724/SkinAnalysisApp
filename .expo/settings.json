@@ -1,0 +1,10 @@
+{
+  "hostType": "lan",
+  "lanType": "ip",
+  "dev": true,
+  "minify": false,
+  "urlRandomness": "jMiQjCM",
+  "https": false,
+  "scheme": "exp+myfirstapp",
+  "devClient": false
+}

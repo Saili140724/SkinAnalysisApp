@@ -1,0 +1,97 @@
+{
+  "acne": {
+    "home_remedies": [
+      "Wash your face twice daily with a gentle, sulfate-free cleanser",
+      "Avoid touching your face with unwashed hands",
+      "Use non-comedogenic moisturizers",
+      "Apply ice on inflamed pimples for a few minutes"
+    ],
+    "personalized": [
+      "For oily skin: use a foaming face wash with salicylic acid",
+      "For dry skin: use a cream-based cleanser and avoid over-exfoliating",
+      "If you wear makeup daily: choose oil-free and non-comedogenic products",
+      "If acne persists for 8+ weeks, consult a dermatologist for prescription treatments"
+    ]
+  },
+  "dry_skin": {
+    "home_remedies": [
+      "Moisturize immediately after bathing",
+      "Avoid hot showers; use lukewarm water",
+      "Drink plenty of water throughout the day",
+      "Use a humidifier during winter months"
+    ],
+    "personalized": [
+      "For very dry skin: use thick creams with ceramides or shea butter",
+      "If you swim regularly: apply petroleum jelly before swimming",
+      "For sensitive skin: avoid fragranced lotions"
+    ]
+  },
+  "dark_spots": {
+    "home_remedies": [
+      "Apply aloe vera gel on the spots daily",
+      "Use sunscreen SPF 30 or higher every morning",
+      "Include vitamin C-rich foods in your diet",
+      "Avoid picking at the spots"
+    ],
+    "personalized": [
+      "For oily skin: use lightweight vitamin C serums",
+      "For mature skin: consider products with niacinamide",
+      "If spots are due to acne scars: try chemical exfoliants like lactic acid (patch test first)"
+    ]
+  },
+  "sunburn": {
+    "home_remedies": [
+      "Apply cool compresses to affected areas",
+      "Use aloe vera gel for soothing",
+      "Drink extra water to stay hydrated",
+      "Avoid direct sunlight until healed"
+    ],
+    "personalized": [
+      "For severe redness: use hydrocortisone cream (consult doctor)",
+      "If prone to sunburn: wear SPF 50+ and reapply every 2 hours",
+      "Use UPF-rated clothing when outdoors"
+    ]
+  },
+  "oilySkin": {
+    "homeRemedies": [
+      "Wash face twice a day with mild soap",
+      "Use multani mitti (Fuller's earth) mask once a week",
+      "Pat face dry instead of rubbing",
+      "Avoid heavy makeup during hot days"
+    ],
+    "personalizedSkincare": [
+      "Use an oil-control gel-based moisturizer",
+      "Apply niacinamide serum (5%) daily",
+      "Choose a clay mask with kaolin once a week",
+      "Use a mattifying sunscreen"
+    ]
+  },
+  "pigmentation": {
+    "homeRemedies": [
+      "Apply potato juice on dark spots for 15 minutes",
+      "Use turmeric mixed with yogurt as a mask",
+      "Wear sunscreen daily to prevent worsening",
+      "Increase intake of vitamin C-rich foods"
+    ],
+    "personalizedSkincare": [
+      "Apply vitamin C serum (10-20%) every morning",
+      "Use azelaic acid (10%) cream at night",
+      "Consider chemical exfoliation with lactic acid",
+      "Consult dermatologist for laser treatment options"
+    ]
+  },
+  "wrinkles": {
+    "homeRemedies": [
+      "Massage face with almond oil before sleeping",
+      "Apply mashed banana mask for 15 minutes",
+      "Eat antioxidant-rich foods like berries and spinach",
+      "Stay hydrated throughout the day"
+    ],
+    "personalizedSkincare": [
+      "Use a retinol cream 2-3 times a week",
+      "Apply peptide-based moisturizer",
+      "Wear SPF 50 sunscreen daily",
+      "Consider professional micro-needling sessions"
+    ]
+  }
+}
